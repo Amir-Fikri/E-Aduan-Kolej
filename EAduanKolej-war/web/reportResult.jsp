@@ -118,7 +118,7 @@
    <%= escapeHtml(report.getDepartment()) %></p>
 
     <a href="submitReport.jsp">Back to Submit Report</a> |
-    <a href="my-tickets.html">Back to My Reports</a>
+    <a href="MyReportsServlet">Back to My Reports</a>
 
 </body>
 </html>

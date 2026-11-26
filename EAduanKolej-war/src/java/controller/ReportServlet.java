@@ -6,6 +6,8 @@
 package controller;
 
 import model.Report;
+import model.ReportDAO;
+import model.User;
 import java.io.IOException;
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
@@ -38,6 +40,12 @@ protected void processRequest(HttpServletRequest request,
 
     request.setCharacterEncoding("UTF-8");
 
+    User user = (User) request.getSession().getAttribute("user");
+    if (user == null || !"Student".equals(user.getRole())) {
+        response.sendRedirect("login.jsp");
+        return;
+    }
+
     // 1. Get data from JSP form
     String title = request.getParameter("title");
     String block = request.getParameter("block");
@@ -55,6 +63,15 @@ if (title == null || title.trim().isEmpty()
     response.sendError(
         HttpServletResponse.SC_BAD_REQUEST,
         "Please complete all required fields."
+    );
+    return;
+}
+
+if (title.length() > 100 || room.length() > 20 || description.length() > 1000) {
+
+    response.sendError(
+        HttpServletResponse.SC_BAD_REQUEST,
+        "Title, room number or description is too long."
     );
     return;
 }
@@ -111,6 +128,13 @@ if ("Electrical".equals(category)) {
 }
 
 report.setStatus("Pending");
+report.setStudentId(user.getUserId());
+
+try {
+    ReportDAO.addReport(report);
+} catch (Exception e) {
+    throw new ServletException(e);
+}
 
 
     // 4. Pass report to JSP
