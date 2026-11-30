@@ -27,7 +27,7 @@
 
             <form class="auth-form" action="RegisterServlet" method="post" onsubmit="return checkPasswords()">
                 <label for="fullName">Full Name</label>
-                <input type="text" id="fullName" name="fullName" required autocomplete="name">
+                <input type="text" id="fullName" name="fullName" maxlength="100" required autocomplete="name">
 
                 <div class="field-row">
                     <div>
@@ -43,16 +43,16 @@
                 </div>
 
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" required autocomplete="email">
+                <input type="email" id="email" name="email" maxlength="100" required autocomplete="email">
 
                 <div class="field-row">
                     <div>
                         <label for="kolej">Kolej</label>
-                        <input type="text" id="kolej" name="kolej" required>
+                        <input type="text" id="kolej" name="kolej" maxlength="50" required>
                     </div>
                     <div>
                         <label for="room">Block &amp; Room No.</label>
-                        <input type="text" id="room" name="room" required placeholder="e.g. A-2-15">
+                        <input type="text" id="room" name="room" maxlength="20" required placeholder="e.g. A-2-15">
                     </div>
                 </div>
 

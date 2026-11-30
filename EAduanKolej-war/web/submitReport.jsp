@@ -72,7 +72,7 @@ button:hover {
 <form action="${pageContext.request.contextPath}/ReportServlet" method="post">
 
         <label>Report Title:</label><br>
-        <input type="text" name="title" required>
+        <input type="text" name="title" maxlength="100" required>
         <br><br>
 
         <label>Hostel Block:</label><br>
@@ -85,7 +85,7 @@ button:hover {
         <br><br>
 
         <label>Room Number:</label><br>
-        <input type="text" name="room" required>
+        <input type="text" name="room" maxlength="20" required>
         <br><br>
 
         <label>Damage Category:</label><br>
@@ -98,13 +98,15 @@ button:hover {
         <br><br>
 
         <label>Description:</label><br>
-        <textarea name="description" rows="5" cols="40"
+        <textarea name="description" rows="5" cols="40" maxlength="1000"
                   required></textarea>
         <br><br>
 
         <button type="submit">Submit Report</button>
 
     </form>
+
+    <p><a href="MyReportsServlet">Back to My Reports</a></p>
 
 </body>
 </html>
