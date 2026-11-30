@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Reports · EAduanKolej</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/global.css" />
+    <link rel="stylesheet" href="assets/css/student-reports.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="my-tickets.html">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span>
+          <span>EAduan<span class="brand-accent">Kolej</span><small>ROOM MAINTENANCE</small></span>
+        </a>
+        <div class="sidebar-label">WORKSPACE</div>
+        <nav aria-label="Student navigation">
+          <a class="nav-link active" aria-current="page" href="my-tickets.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 10h6M9 14h6M9 18h3"/></svg>
+            <span>My reports</span><span class="nav-count">3</span>
+          </a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a class="logout-link" href="login.html?logout=1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v16h5M10 12h11m-4-4 4 4-4 4"/></svg>
+            <span>Logout</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+    <main id="main" class="main" tabindex="-1">
+      <header class="page-top">
+        <div>
+          <span class="eyebrow">ADUAN PORTAL</span>
+          <p class="breadcrumb">Maintenance <span>/</span> My reports</p>
+        </div>
+        <div class="profile">
+          <span class="avatar">N</span>
+          <div><strong>Nur Aisyah binti Rahman</strong><span>Student · Kolej Jati</span></div>
+        </div>
+      </header>
+      <section class="welcome-banner">
+        <div>
+          <span class="eyebrow">A BETTER PLACE TO CALL HOME</span>
+          <h1>Your room. Your reports.<br />All in one place.</h1>
+          <p>Keep an eye on your repairs, from the first report to the final fix.</p>
+        </div>
+        <div class="banner-art" aria-hidden="true">
+          <img src="assets/images/maintenance-banner.svg" alt="" width="260" height="190" />
+        </div>
+      </section>
+      <section aria-label="Report counts by status" class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-icon all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 10h6M9 14h6M9 18h3"/></svg></span>
+          <span><span class="stat-label">Total reports</span><strong class="stat-number">3</strong></span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon pending"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <span><span class="stat-label">Pending</span><strong class="stat-number">1</strong></span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon in-progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6 4 4 3-3a6 6 0 0 1-8 7l-7 7-3-3 7-7a6 6 0 0 1 7-8z"/></svg></span>
+          <span><span class="stat-label">In Progress</span><strong class="stat-number">1</strong></span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon resolved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/></svg></span>
+          <span><span class="stat-label">Resolved</span><strong class="stat-number">1</strong></span>
+        </div>
+      </section>
+      <section class="reports-section" aria-labelledby="reports-heading">
+        <div class="section-heading">
+          <div>
+            <h2 id="reports-heading">My reports <span class="count-badge">3</span></h2>
+            <p>A little update on everything you’ve reported.</p>
+          </div>
+          <a class="button button-primary" href="submit-report.html"><span aria-hidden="true">＋</span> New report</a>
+        </div>
+          <div class="table-wrap">
+            <table class="report-table">
+              <caption class="sr-only">Your maintenance reports</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Report</th>
+                  <th scope="col">Location</th>
+                  <th scope="col">Date submitted</th>
+                  <th scope="col">Priority</th>
+                  <th scope="col">Status</th>
+                  <th scope="col"><span class="sr-only">Actions</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                  <tr>
+                    <td>
+                      <div class="report-cell">
+                        <span class="category-icon">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2S4 11 4 15a8 8 0 0 0 16 0c0-4-8-13-8-13Z"/></svg>
+                        </span>
+                        <div>
+                          <a class="report-title" href="report-result.html">Leaking sink pipe</a>
+                          <span class="report-meta">ADK-1003<span>·</span>Plumbing</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td><strong class="room">A-2-15</strong><span class="cell-secondary">Block A</span></td>
+                    <td class="date-cell">26 Nov 2026</td>
+                    <td><span class="priority priority-medium"><span></span>Medium</span></td>
+                    <td><span class="status-badge status-pending"><span class="status-dot"></span>Pending</span></td>
+                    <td>
+                      <a class="view-link" href="report-result.html" aria-label="View report ADK-1003">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="report-cell">
+                        <span class="category-icon">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-12h-7z"/></svg>
+                        </span>
+                        <div>
+                          <a class="report-title" href="report-result.html">Ceiling fan not working</a>
+                          <span class="report-meta">ADK-1002<span>·</span>Electrical</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td><strong class="room">A-2-15</strong><span class="cell-secondary">Block A</span></td>
+                    <td class="date-cell">24 Nov 2026</td>
+                    <td><span class="priority priority-high"><span></span>High</span></td>
+                    <td><span class="status-badge status-in-progress"><span class="status-dot"></span>In Progress</span></td>
+                    <td>
+                      <a class="view-link" href="report-result.html" aria-label="View report ADK-1002">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div class="report-cell">
+                        <span class="category-icon">
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12V4h12v8M4 12h16v5H4zM6 17v5m12-5v5"/></svg>
+                        </span>
+                        <div>
+                          <a class="report-title" href="report-result.html">Broken study chair</a>
+                          <span class="report-meta">ADK-1001<span>·</span>Furniture</span>
+                        </div>
+                      </div>
+                    </td>
+                    <td><strong class="room">A-2-15</strong><span class="cell-secondary">Block A</span></td>
+                    <td class="date-cell">18 Nov 2026</td>
+                    <td><span class="priority priority-low"><span></span>Low</span></td>
+                    <td><span class="status-badge status-resolved"><span class="status-dot"></span>Resolved</span></td>
+                    <td>
+                      <a class="view-link" href="report-result.html" aria-label="View report ADK-1001">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+                      </a>
+                    </td>
+                  </tr>
+              </tbody>
+            </table>
+          </div>
+        <div class="list-footer">
+          <span>Showing 3 reports</span><span>Only your reports appear here.</span>
+        </div>
+      </section>
+      <aside class="help-strip">
+        <span class="help-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10v1"/></svg></span>
+        <div>
+          <strong>Every report helps make college better.</strong>
+          <p>Our maintenance team will update your report as the repair progresses.</p>
+        </div>
+      </aside>
+      <footer class="page-footer">
+        <span>EAduanKolej <span class="footer-dot">·</span> Made for a better college experience.</span>
+      </footer>
+    </main>
+  </body>
+</html>

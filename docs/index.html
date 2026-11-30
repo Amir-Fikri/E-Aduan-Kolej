@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Storyboard · EAduanKolej</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/global.css" />
+    <style>
+      body { background: #f8fafc; }
+      .sb { max-width: 1100px; margin: 0 auto; padding: 40px 20px 60px; }
+      .sb h1 { font-size: 30px; margin: 8px 0 6px; }
+      .sb > p { color: #475569; max-width: 720px; }
+      .flow { margin-top: 36px; }
+      .flow h2 { font-size: 20px; margin: 0 0 4px; }
+      .flow > p { color: #64748b; margin: 0 0 16px; }
+      .steps { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; counter-reset: step; }
+      .step { display: block; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 16px 18px; color: inherit; text-decoration: none; counter-increment: step; transition: border-color .15s, box-shadow .15s; }
+      .step:hover, .step:focus-visible { border-color: #f59e0b; box-shadow: 0 6px 18px rgba(0,0,0,.06); }
+      .step strong { display: block; margin-bottom: 4px; }
+      .step strong::before { content: counter(step) ". "; color: #d97706; }
+      .step span { font-size: 13px; color: #64748b; }
+      .step code { font-size: 12px; color: #92400e; }
+      .erd { margin-top: 40px; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 18px; }
+      .erd img { width: 100%; height: auto; border-radius: 8px; background: #111; }
+      .note { margin-top: 28px; font-size: 13px; color: #64748b; }
+    </style>
+  </head>
+  <body>
+    <main class="sb">
+      <div class="brand">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span>
+        <span>EAduan<span class="brand-accent">Kolej</span><small>ROOM MAINTENANCE</small></span>
+      </div>
+      <h1>Storyboard</h1>
+      <p>Every screen of the E-Aduan Kolej hostel maintenance system, in the order each user goes through them. Click any screen to open it. The buttons and links inside each page also lead to the next screen.</p>
+
+      <section class="flow">
+        <h2>Student</h2>
+        <p>Register, log in, report damage and follow the repair.</p>
+        <div class="steps">
+          <a class="step" href="register.html"><strong>Register</strong><span>New student creates an account.</span><br><code>register.jsp</code></a>
+          <a class="step" href="login.html?registered=1"><strong>Login</strong><span>Log in with student ID and password.</span><br><code>login.jsp</code></a>
+          <a class="step" href="my-tickets.html"><strong>My reports</strong><span>All of the student's reports with status counts.</span><br><code>my-tickets.jsp</code></a>
+          <a class="step" href="submit-report.html"><strong>Submit report</strong><span>Choose block, room and damage category.</span><br><code>submitReport.jsp</code></a>
+          <a class="step" href="report-result.html"><strong>Report details</strong><span>Priority and department are set automatically.</span><br><code>reportResult.jsp</code></a>
+          <a class="step" href="login.html?logout=1"><strong>Logout</strong><span>Session ends and returns to login.</span><br><code>logout.jsp</code></a>
+        </div>
+      </section>
+
+      <section class="flow">
+        <h2>Technician</h2>
+        <p>Work on the tickets the admin assigned.</p>
+        <div class="steps">
+          <a class="step" href="login.html"><strong>Login</strong><span>Log in with staff ID, e.g. T001.</span><br><code>login.jsp</code></a>
+          <a class="step" href="tech-tickets.html"><strong>Shift board</strong><span>Assigned tickets; update Pending → In Progress → Resolved.</span><br><code>tech-tickets.jsp</code></a>
+          <a class="step" href="login.html?logout=1"><strong>Logout</strong><span>Session ends and returns to login.</span><br><code>logout.jsp</code></a>
+        </div>
+      </section>
+
+      <section class="flow">
+        <h2>Admin</h2>
+        <p>Monitor the system and route tickets to technicians.</p>
+        <div class="steps">
+          <a class="step" href="login.html"><strong>Login</strong><span>Log in with staff ID, e.g. A001.</span><br><code>login.jsp</code></a>
+          <a class="step" href="dashboard.html"><strong>Dashboard</strong><span>Ticket and user counts, volume by block and category, technician workload.</span><br><code>dashboard.jsp</code></a>
+          <a class="step" href="admin-tickets.html"><strong>Manage tickets</strong><span>Assign technicians and delete duplicate reports.</span><br><code>admin-tickets.jsp</code></a>
+          <a class="step" href="login.html?logout=1"><strong>Logout</strong><span>Session ends and returns to login.</span><br><code>logout.jsp</code></a>
+        </div>
+      </section>
+
+      <section class="erd">
+        <h2>Entity Relationship Diagram</h2>
+        <a href="ERD-E-Aduan-Kolej.png"><img src="ERD-E-Aduan-Kolej.png" alt="ERD of E-Aduan Kolej: roles, users, technicians, departments, categories, tickets, rooms, blocks, ticket status logs and feedback" width="1225" height="772" /></a>
+      </section>
+
+      <p class="note">This is a static HTML prototype with sample data, so forms do not save anything. The working system is built with JSP, Servlets and Java DB in the <code>EAduanKolej-war</code> folder of this repository.</p>
+    </main>
+  </body>
+</html>

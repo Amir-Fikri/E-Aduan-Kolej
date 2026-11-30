@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shift Board · EAduanKolej</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/global.css" />
+    <link rel="stylesheet" href="assets/css/tech-tickets.css" />
+  </head>
+  <body class="theme-tech">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="tech-tickets.html">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg></span>
+          <span>EAduan<span class="brand-accent">Kolej</span><small>ROOM MAINTENANCE</small></span>
+        </a>
+        <div class="sidebar-label">WORKSPACE</div>
+        <nav aria-label="Technician navigation">
+          <a class="nav-link active" aria-current="page" href="tech-tickets.html">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6 4 4 3-3a6 6 0 0 1-8 7l-7 7-3-3 7-7a6 6 0 0 1 7-8z"/></svg>
+            <span>Shift board</span><span class="nav-count">2</span>
+          </a>
+        </nav>
+        <div class="sidebar-bottom">
+          <a class="logout-link" href="login.html?logout=1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v16h5M10 12h11m-4-4 4 4-4 4"/></svg>
+            <span>Logout</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+    <main id="main" class="main" tabindex="-1">
+      <header class="page-top">
+        <div>
+          <span class="eyebrow">TECHNICIAN PORTAL</span>
+          <p class="breadcrumb">Maintenance <span>/</span> Shift board</p>
+        </div>
+        <div class="profile">
+          <span class="avatar">A</span>
+          <div><strong>Ali Hassan</strong><span>Technician · Electrical Department</span></div>
+        </div>
+      </header>
+
+      <section aria-label="Ticket counts by status" class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-icon all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M9 10h6M9 14h6M9 18h3"/></svg></span>
+          <span><span class="stat-label">Assigned to me</span><strong class="stat-number">2</strong></span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon pending"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <span><span class="stat-label">Pending</span><strong class="stat-number">1</strong></span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon in-progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 6 4 4 3-3a6 6 0 0 1-8 7l-7 7-3-3 7-7a6 6 0 0 1 7-8z"/></svg></span>
+          <span><span class="stat-label">In Progress</span><strong class="stat-number">1</strong></span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon resolved"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/></svg></span>
+          <span><span class="stat-label">Resolved</span><strong class="stat-number">0</strong></span>
+        </div>
+      </section>
+
+      <section class="reports-section" aria-labelledby="tickets-heading">
+        <div class="section-heading">
+          <div>
+            <h2 id="tickets-heading">My tickets <span class="count-badge">2</span></h2>
+            <p>Tickets the admin has assigned to you. Update the status as you work.</p>
+          </div>
+        </div>
+          <div class="table-wrap">
+            <table class="report-table tech-table">
+              <caption class="sr-only">Maintenance tickets assigned to you</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Ticket</th>
+                  <th scope="col">Location</th>
+                  <th scope="col">Reported</th>
+                  <th scope="col">Priority</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Update</th>
+                </tr>
+              </thead>
+              <tbody>
+                  <tr>
+                    <td>
+                      <div>
+                        <strong class="report-title">Light bulb blown</strong>
+                        <span class="report-meta">ADK-1004<span>·</span>Electrical<span>·</span>Muhammad Irfan</span>
+                        <span class="cell-secondary">The main room light went off last night and will not switch on.</span>
+                      </div>
+                    </td>
+                    <td><strong class="room">B-1-07</strong><span class="cell-secondary">Block B</span></td>
+                    <td class="date-cell">27 Nov 2026</td>
+                    <td><span class="priority priority-high"><span></span>High</span></td>
+                    <td><span class="status-badge status-pending"><span class="status-dot"></span>Pending</span></td>
+                    <td>
+                      <form action="tech-tickets.html" onsubmit="return false;">
+                        <input type="hidden" name="reportId" value="1004">
+                        <select name="status" aria-label="New status for ADK-1004">
+                          <option selected>Pending</option>
+                          <option>In Progress</option>
+                          <option>Resolved</option>
+                        </select>
+                        <button type="submit" class="button button-primary button-small">Save</button>
+                      </form>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <div>
+                        <strong class="report-title">Ceiling fan not working</strong>
+                        <span class="report-meta">ADK-1002<span>·</span>Electrical<span>·</span>Nur Aisyah binti Rahman</span>
+                        <span class="cell-secondary">Fan does not spin at any speed. Switch light is on.</span>
+                      </div>
+                    </td>
+                    <td><strong class="room">A-2-15</strong><span class="cell-secondary">Block A</span></td>
+                    <td class="date-cell">24 Nov 2026</td>
+                    <td><span class="priority priority-high"><span></span>High</span></td>
+                    <td><span class="status-badge status-in-progress"><span class="status-dot"></span>In Progress</span></td>
+                    <td>
+                      <form action="tech-tickets.html" onsubmit="return false;">
+                        <input type="hidden" name="reportId" value="1002">
+                        <select name="status" aria-label="New status for ADK-1002">
+                          <option>Pending</option>
+                          <option selected>In Progress</option>
+                          <option>Resolved</option>
+                        </select>
+                        <button type="submit" class="button button-primary button-small">Save</button>
+                      </form>
+                    </td>
+                  </tr>
+              </tbody>
+            </table>
+          </div>
+      </section>
+
+      <footer class="page-footer">
+        <span>EAduanKolej <span class="footer-dot">·</span> Every fix makes college feel like home.</span>
+      </footer>
+    </main>
+  </body>
+</html>
