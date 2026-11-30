@@ -4,9 +4,7 @@ Hostel room maintenance complaint system for students, technicians and admins. C
 
 ## Storyboard
 
-View every screen in the browser, no setup needed:
-
-**https://amir-fikri.github.io/E-Aduan-Kolej/**
+Clone the repository and open **[`docs/index.html`](docs/index.html)** in a browser. No setup is needed.
 
 The storyboard is a static HTML copy of each page with sample data, kept in the [`docs`](docs) folder. The ERD is at [`docs/ERD-E-Aduan-Kolej.png`](docs/ERD-E-Aduan-Kolej.png).
 
